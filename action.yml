@@ -73,7 +73,7 @@ runs:
   steps:
     - id: setup-java
       if: ${{ inputs.java-version != null }}
-      uses: actions/setup-java@v4
+      uses: actions/setup-java@v5
       with:
         distribution: '${{ inputs.java-distribution }}'
         java-version: ${{ inputs.java-version }}
