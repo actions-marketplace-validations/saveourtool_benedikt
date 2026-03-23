@@ -79,7 +79,7 @@ runs:
         java-version: ${{ inputs.java-version }}
 
     - id: download-diktat
-      uses: robinraju/release-downloader@v1.8
+      uses: robinraju/release-downloader@v1.12
       with:
         repository: "saveourtool/diktat"
         tag: "v2.0.0"
