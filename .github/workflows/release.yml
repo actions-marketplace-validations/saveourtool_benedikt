@@ -22,7 +22,7 @@ jobs:
     name: Calculate the release version
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
 
         # Infer the release version. Assumes that tags are named `vX.Y.Z`.
       - id: version
